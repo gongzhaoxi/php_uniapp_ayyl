@@ -56,3 +56,10 @@ All rights reserved。
 ThinkPHP® 商标和著作权所有者为上海顶想信息科技有限公司。
 
 更多细节参阅 [LICENSE.txt](LICENSE.txt)
+
+命令：
+git clone https://github.com/gongzhaoxi/php_uniapp_ayyl.git ayyl.com
+git add .
+git commit -m "本次修改的说明"
+git push
+
